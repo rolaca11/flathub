@@ -13,6 +13,7 @@
     "--device=dri",
     "--socket=pulseaudio",
     "--filesystem=home",
+    "--filesystem=xdg-config",
     "--share=network",
     "--talk-name=org.freedesktop.Notifications"
   ],
